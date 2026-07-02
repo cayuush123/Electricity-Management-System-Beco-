@@ -1,0 +1,6 @@
+@BECOElectricityAPI_HostAddress = http://localhost:5188
+
+GET {{BECOElectricityAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

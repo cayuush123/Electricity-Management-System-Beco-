@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\model\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\model\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\controllers\\meterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\controllers\\meterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\model\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\model\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\model\\meters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\model\\meters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\model\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|e:\\aisha mohamud muse_c1230327\\becoelectricityapi\\becoelectricityapi\\becoelectricityapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16278C25-7103-477A-92D8-3414860C5085}|BECOElectricityAPI\\BECOElectricityAPI.csproj|solutionrelative:becoelectricityapi\\becoelectricityapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAmwJIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:32:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Controllers\\CustomersController.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAmwJIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:31:40.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MetersController.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\MetersController.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Controllers\\MetersController.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\MetersController.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Controllers\\MetersController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwJ0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:33:19.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BillsController.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\BillsController.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Controllers\\BillsController.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\BillsController.cs*",
+              "RelativeToolTip": "BECOElectricityAPI\\Controllers\\BillsController.cs*",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAowC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:33:58.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bills.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Bills.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Model\\Bills.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Bills.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Model\\Bills.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:40:44.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Employees.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Model\\Employees.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Employees.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Model\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:39:05.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Program.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Program.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Program.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:58:13.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payments.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Payments.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Model\\Payments.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Payments.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Model\\Payments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:41:26.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Controllers\\PaymentsController.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwFoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:34:44.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Meters.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Meters.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Model\\Meters.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Meters.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Model\\Meters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:40:05.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Data\\DatabaseHelper.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:47:56.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\appsettings.json",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\appsettings.json",
+              "RelativeToolTip": "BECOElectricityAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-23T18:53:41.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Customers.cs",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\Model\\Customers.cs",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\Model\\Customers.cs",
+              "RelativeToolTip": "BECOElectricityAPI\\Model\\Customers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:38:29.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BECOElectricityAPI.csproj",
+              "DocumentMoniker": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\BECOElectricityAPI.csproj",
+              "RelativeDocumentMoniker": "BECOElectricityAPI\\BECOElectricityAPI.csproj",
+              "ToolTip": "E:\\Aisha Mohamud Muse_C1230327\\BECOElectricityAPI\\BECOElectricityAPI\\BECOElectricityAPI.csproj",
+              "RelativeToolTip": "BECOElectricityAPI\\BECOElectricityAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T18:26:26.615Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
